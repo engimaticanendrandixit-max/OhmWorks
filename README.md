@@ -176,6 +176,8 @@ Project screenshots will be available in the **screenshots/** folder.
 
 The goal of **OHM Works** is to evolve into a complete Electrical Engineering Design Suite capable of circuit editing, simulation, analysis, visualization, and AI-assisted circuit recognition—bringing together features inspired by tools like Proteus, KiCad, LTspice, and Falstad into a single modern application.
 
+# 📃 Copyright info 
+
 Copyright © 2026 Anendra Narayan Dixit. All Rights Reserved.
 
 OHM Works is an independently developed software project.
